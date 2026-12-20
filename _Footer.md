@@ -1,0 +1,1 @@
+Unauthorised App Removal © MDM Magic · [mdmmagic.au](https://mdmmagic.au) · [Releases](https://github.com/MDMMagic/Unauthorised_App_Removal/releases) · [Log issues & feature requests](https://github.com/MDMMagic/Unauthorised_App_Removal/issues) · [[Support]] · [info@mdmmagic.au](mailto:info@mdmmagic.au)
